@@ -1,0 +1,125 @@
+*{box-sizing: border-box;}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.nav-bar{
+    border-bottom: 2px solid ;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 0;
+}
+.brand{
+    font-size: 40px;
+    font-weight: bold;
+    color: #333;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.info-bar{
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.spiral{
+    font-size: 45px;
+}
+
+.scoreboard{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    row-gap: 10px;
+    column-gap: 5px;
+    max-width: 250px;
+   width: 100%;
+   margin: 10px auto;
+
+}
+.scoreboard-letter{
+    border: 2px solid #ccc ;
+    display: flex;
+    height: 45px;
+    width: 45px;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 30px;
+
+}
+.correct{
+    background-color: green;
+    color:white;
+}
+
+.close{
+    background-color: goldenrod;
+    color:white;
+}
+.wrong{
+    background-color: red;
+    color:white;
+}
+
+.spiral{
+    animation:spin 1.5s linear infinite;
+    font-size: 30px;
+}
+
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+    
+}
+.invalid {
+    animation: flash 1s;
+}
+
+.hidden{
+    visibility: hidden;
+}
+
+.winner{
+    animation: rainbow 4s infinite linear;
+}
+
+@keyframes flash {
+    10% {
+        border: solid crimson;
+    }
+    100%{
+        border:solid #ccc;
+    }
+}
+
+@keyframes rainbow {
+    100%,
+    0% {
+        color: red;
+    }
+    14% {
+        color: orange;
+    }
+    28% {
+        color: yellow;
+    }
+    42% {
+        color: green;
+    }
+    57% {
+       color: blue;
+    }
+    71% {
+        color: indigo;
+    }
+    85% {
+        color: violet;
+    }
+}
